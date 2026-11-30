@@ -1,3 +1,5 @@
+LANG [RU](https://github.com/r4mdevelopment/r4mdevelopment/blob/main/README.ru.md) | **EN**
+
 # Software Developer
 
 I’m Vadim. I build backend services, web applications, and automation tools. I work primarily with Python and have also built projects in Java, C++, and JavaScript. I’m open to software development roles.

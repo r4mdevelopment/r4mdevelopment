@@ -1,57 +1,31 @@
-<div align="center">
+# Software Developer
 
-<table style="
-  width: 90%;
-  max-width: 900px;
-  border-radius: 12px;
-  overflow: hidden;
-  border: 1px solid #30363d;
-  font-family: 'Fira Code', monospace;
-">
-<tr>
-  <td style="
-    padding: 10px;
-    background: linear-gradient(90deg, #E95420, #2C001E);
-    border-radius: 10px 0 0 0;
-    width: 50%;
-  ">
-    <span style="font-size: 16px; color:#ff5f56;">●</span>
-    <span style="font-size: 16px; color:#ffbd2e; margin-left:4px;">●</span>
-    <span style="font-size: 16px; color:#27c93f; margin-left:4px;">●ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ</span>
-  </td>
-  <td style="width: 40px;">
-    <span style="font-size: 14px; color:#ffffff;">X</span>
-  </td>
-</tr>
-<tr>
+I’m Vadim. I build backend services, web applications, and automation tools. I work primarily with Python and have also built projects in Java, C++, and JavaScript. I’m open to software development roles.
 
-<td colspan="2" style="background:#0d1117; padding:25px; color:#C9D1D9;">
+## What I work with
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&duration=1000&pause=100&color=00FF00&multiline=true&repeat=false&width=1000&height=500&lines=hism@ubuntu:~$+hi+there!;—+Welcome+to+my+GitHub+profile.;hism@ubuntu:~$+whoami;—+Backend+Developer+|+Software+Engineering+Student+@+SPbPU;hism@ubuntu:~$+skills+--list;—+Python,+FastAPI,+SQLAlchemy,+PostgreSQL;—+Bots+(aiogram,+Discord.py,+VK+API);—+Automation,+Parsers;—+Databases,+API+Design,+Testing+(pytest,+locust);hism@ubuntu:~$+contact+--list;—+Telegram:+@h1smx;—+Email:+vadim-chita@yandex.ru;hism@ubuntu:~$+show+tech-stack;Python,+FastAPI,+SQLAlchemy,+PostgreSQL,+SQLite,+HTML,+CSS,+JavaScript,+Pytest;Locust,+aiogram,+Discord.py,+VK+API,+Java,+C%2B%2B,+C%23;hism@ubuntu:~$+exit;—+Session+closed.+Have+a+great+day!+🔥)
+- **Backend:** Python, FastAPI, SQLAlchemy, PostgreSQL, Redis, and REST APIs.
+- **Other languages and web:** Java, C++, JavaScript, HTML, and CSS.
+- **Testing and delivery:** pytest, Locust, Docker Compose, and GitHub Actions.
+- **Server setup:** hands-on experience with basic server hardening, firewall rules and port configuration, network tunnels, and connecting domains to servers through DNS.
 
-</td></tr>
-</table>
+## AI in my workflow
 
-</div>
+I use AI tools to explore implementation options, debug issues, and streamline repetitive development tasks. I review the code and verify the results myself. I’m also exploring how AI tools integrate with development workflows through MCP.
 
-<p align="center" style="margin-top:20px;">
-<img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white"/>
-<img src="https://img.shields.io/badge/SQLAlchemy-FF3232?logo=databricks&logoColor=white"/>
-<img src="https://img.shields.io/badge/PostgreSQL-316192?logo=postgresql&logoColor=white"/>
-<img src="https://img.shields.io/badge/SQLite-07405E?logo=sqlite&logoColor=white"/>
-<img src="https://img.shields.io/badge/HTML-E34F26?logo=html5&logoColor=white"/>
-<img src="https://img.shields.io/badge/CSS-1572B6?logo=css3&logoColor=white"/>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black"/>
-<img src="https://img.shields.io/badge/Pytest-0A9EDC?logo=pytest&logoColor=white"/>
-<img src="https://img.shields.io/badge/Locust-2E8B57?logo=locust&logoColor=white"/>
-<img src="https://img.shields.io/badge/aiogram-2CA5E0?logo=telegram&logoColor=white"/>
-<img src="https://img.shields.io/badge/Telegram%20Bot%20API-229ED9?logo=telegram&logoColor=white"/>
-<img src="https://img.shields.io/badge/Discord.py-5865F2?logo=discord&logoColor=white"/>
-<img src="https://img.shields.io/badge/VK%20API-4680C2?logo=vk&logoColor=white"/>
-<img src="https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white"/>
-<img src="https://img.shields.io/badge/C++-00599C?logo=cplusplus&logoColor=white"/>
-<img src="https://img.shields.io/badge/C%23-239120?logo=csharp&logoColor=white"/>
-</p>
+## Open-source contribution
 
-<p align="center"> <a href="https://t.me/h1smx"> <img src="https://img.shields.io/badge/Telegram-@h1smx-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" /> </a> &nbsp;&nbsp;&nbsp; <a href="mailto:vadim-chita@yandex.ru"> <img src="https://img.shields.io/badge/Email-vadim--chita%40yandex.ru-D14836?style=for-the-badge&logo=gmail&logoColor=white" /> </a> </p>
+- [Obsidian Context MCP](https://github.com/hotterinc/Cursor_MCP_for_Obsidian) — contributed to [0.2.9](https://github.com/hotterinc/Cursor_MCP_for_Obsidian/releases/tag/v0.2.9) and [0.2.10](https://github.com/hotterinc/Cursor_MCP_for_Obsidian/releases/tag/v0.2.10), working on MCP support for Codex on Windows so it can use context from a local Obsidian vault.
+
+## Selected projects
+
+- [URL Shortener](https://github.com/r4mdevelopment/url-shortener) — FastAPI service for short links, with PostgreSQL sharding and a Redis-backed worker for redirect analytics.
+- [SmartGate](https://github.com/r4mdevelopment/SmartGate) — Python tool that checks and updates DNS records using scheduled GitHub Actions. Includes a preview mode and rollback.
+- [Watch](https://github.com/r4mdevelopment/Watch) — full-stack movie catalog with a FastAPI and PostgreSQL backend, a JavaScript frontend, and load tests with Locust.
+- [API Polling](https://github.com/r4mdevelopment/api-polling) — multithreaded Java application that polls public APIs on a schedule and exports results to JSON or CSV.
+
+## Contact
+
+- [Telegram](https://t.me/h1smx) 
+
+- [Email](mailto:hismboxxx@gmail.com)

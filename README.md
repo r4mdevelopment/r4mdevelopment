@@ -26,6 +26,27 @@ I use AI tools to explore implementation options, debug issues, and streamline r
 
 ## Contact
 
-- [Telegram](https://t.me/h1smx) 
-
+- [Telegram](https://t.me/h1smx)
 - [Email](mailto:hismboxxx@gmail.com)
+
+## Tools & technologies
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-B94709?style=flat-square&logo=openjdk&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-C7441F?style=flat-square&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-663399?style=flat-square&logo=css&logoColor=white)
+
+![FastAPI](https://img.shields.io/badge/FastAPI-007F73?style=flat-square&logo=fastapi&logoColor=white)
+![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-A81D22?style=flat-square&logo=sqlalchemy&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169A1?style=flat-square&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-B62524?style=flat-square&logo=redis&logoColor=white)
+![pytest](https://img.shields.io/badge/pytest-316A9A?style=flat-square&logo=pytest&logoColor=white)
+![Locust](https://img.shields.io/badge/Locust-2E704D?style=flat-square)
+
+![NGINX](https://img.shields.io/badge/NGINX-008044?style=flat-square&logo=nginx&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-126BA8?style=flat-square&logo=docker&logoColor=white)
+![Docker Compose](https://img.shields.io/badge/Docker%20Compose-126BA8?style=flat-square&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-C63A22?style=flat-square&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-176ACA?style=flat-square&logo=githubactions&logoColor=white)

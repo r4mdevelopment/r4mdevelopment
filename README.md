@@ -1,4 +1,4 @@
-### LANGUAGE [RU](https://github.com/r4mdevelopment/r4mdevelopment/blob/main/README.ru.md) | **EN**
+### LANGUAGE - [RU](https://github.com/r4mdevelopment/r4mdevelopment/blob/main/README.ru.md) | **EN**
 
 # Software Developer
 

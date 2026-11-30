@@ -1,4 +1,4 @@
-LANG **RU** | [EN](https://github.com/r4mdevelopment)
+### ЯЗЫК - **RU** | [EN](https://github.com/r4mdevelopment)
 
 # Разработчик ПО
 
